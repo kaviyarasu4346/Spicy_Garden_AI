@@ -1,0 +1,68 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+client/.env
+client/.env.*
+!client/.env.example
+
+server/.env
+server/.env.*
+!server/.env.example
+
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build outputs
+dist/
+client/dist/
+server/dist/
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime files
+*.pid
+*.pid.lock
+
+# Cache
+.cache/
+.vite/
+.eslintcache
+coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local uploads and temporary files
+tmp/
+temp/
+uploads/
+backups/
+
+# Local database files
+*.sqlite
+*.sqlite3
+
+# AI and local tool files
+.opencode/
+.codex/
+
+# Windows artifacts
+nul
